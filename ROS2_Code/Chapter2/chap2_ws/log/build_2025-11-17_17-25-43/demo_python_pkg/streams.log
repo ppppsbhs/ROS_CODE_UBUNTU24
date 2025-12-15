@@ -1,0 +1,25 @@
+[0.712s] Invoking command in '/home/jj/ROS2_Code/Chapter2/chap2_ws/src/demo_python_pkg': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/jj/ROS2_Code/Chapter2/chap2_ws/build/demo_python_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jj/ROS2_Code/Chapter2/chap2_ws/install/demo_python_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/demo_python_pkg build --build-base /home/jj/ROS2_Code/Chapter2/chap2_ws/build/demo_python_pkg/build install --record /home/jj/ROS2_Code/Chapter2/chap2_ws/build/demo_python_pkg/install.log --single-version-externally-managed install_data
+[0.923s] running egg_info
+[0.930s] writing ../../build/demo_python_pkg/demo_python_pkg.egg-info/PKG-INFO
+[0.930s] writing dependency_links to ../../build/demo_python_pkg/demo_python_pkg.egg-info/dependency_links.txt
+[0.931s] writing entry points to ../../build/demo_python_pkg/demo_python_pkg.egg-info/entry_points.txt
+[0.931s] writing requirements to ../../build/demo_python_pkg/demo_python_pkg.egg-info/requires.txt
+[0.931s] writing top-level names to ../../build/demo_python_pkg/demo_python_pkg.egg-info/top_level.txt
+[0.949s] reading manifest file '../../build/demo_python_pkg/demo_python_pkg.egg-info/SOURCES.txt'
+[0.950s] adding license file 'LICENSE'
+[0.950s] writing manifest file '../../build/demo_python_pkg/demo_python_pkg.egg-info/SOURCES.txt'
+[0.950s] running build
+[0.950s] running build_py
+[0.951s] running install
+[0.954s] running install_lib
+[0.964s] running install_data
+[0.964s] running install_egg_info
+[0.974s] removing '/home/jj/ROS2_Code/Chapter2/chap2_ws/install/demo_python_pkg/lib/python3.12/site-packages/demo_python_pkg-0.0.0-py3.12.egg-info' (and everything under it)
+[0.974s] Copying ../../build/demo_python_pkg/demo_python_pkg.egg-info to /home/jj/ROS2_Code/Chapter2/chap2_ws/install/demo_python_pkg/lib/python3.12/site-packages/demo_python_pkg-0.0.0-py3.12.egg-info
+[0.975s] running install_scripts
+[1.053s] Installing learn_thread script to /home/jj/ROS2_Code/Chapter2/chap2_ws/install/demo_python_pkg/lib/demo_python_pkg
+[1.053s] Installing person_node script to /home/jj/ROS2_Code/Chapter2/chap2_ws/install/demo_python_pkg/lib/demo_python_pkg
+[1.054s] Installing python_node script to /home/jj/ROS2_Code/Chapter2/chap2_ws/install/demo_python_pkg/lib/demo_python_pkg
+[1.055s] Installing writer_node script to /home/jj/ROS2_Code/Chapter2/chap2_ws/install/demo_python_pkg/lib/demo_python_pkg
+[1.055s] writing list of installed files to '/home/jj/ROS2_Code/Chapter2/chap2_ws/build/demo_python_pkg/install.log'
+[1.073s] Invoked command in '/home/jj/ROS2_Code/Chapter2/chap2_ws/src/demo_python_pkg' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/jj/ROS2_Code/Chapter2/chap2_ws/build/demo_python_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jj/ROS2_Code/Chapter2/chap2_ws/install/demo_python_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/demo_python_pkg build --build-base /home/jj/ROS2_Code/Chapter2/chap2_ws/build/demo_python_pkg/build install --record /home/jj/ROS2_Code/Chapter2/chap2_ws/build/demo_python_pkg/install.log --single-version-externally-managed install_data

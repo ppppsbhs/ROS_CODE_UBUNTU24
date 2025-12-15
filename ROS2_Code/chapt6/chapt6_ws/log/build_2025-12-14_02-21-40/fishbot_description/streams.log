@@ -1,0 +1,51 @@
+[0.006s] Invoking command in '/home/jj/chapt6/chapt6_ws/build/fishbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/jj/chapt6/chapt6_ws/src/fishbot_description -DCMAKE_INSTALL_PREFIX=/home/jj/chapt6/chapt6_ws/install/fishbot_description
+[0.137s] -- The C compiler identification is GNU 13.3.0
+[0.213s] -- The CXX compiler identification is GNU 13.3.0
+[0.224s] -- Detecting C compiler ABI info
+[0.276s] -- Detecting C compiler ABI info - done
+[0.281s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.281s] -- Detecting C compile features
+[0.281s] -- Detecting C compile features - done
+[0.285s] -- Detecting CXX compiler ABI info
+[0.332s] -- Detecting CXX compiler ABI info - done
+[0.337s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.337s] -- Detecting CXX compile features
+[0.338s] -- Detecting CXX compile features - done
+[0.344s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.414s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.473s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.529s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.529s] -- Configured 'flake8' exclude dirs and/or files: 
+[0.530s] -- Added test 'lint_cmake' to check CMake code style
+[0.530s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.530s] -- Added test 'xmllint' to check XML markup files
+[0.531s] -- Configuring done (0.5s)
+[0.532s] -- Generating done (0.0s)
+[0.533s] -- Build files have been written to: /home/jj/chapt6/chapt6_ws/build/fishbot_description
+[0.537s] Invoked command in '/home/jj/chapt6/chapt6_ws/build/fishbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/jj/chapt6/chapt6_ws/src/fishbot_description -DCMAKE_INSTALL_PREFIX=/home/jj/chapt6/chapt6_ws/install/fishbot_description
+[0.537s] Invoking command in '/home/jj/chapt6/chapt6_ws/build/fishbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/jj/chapt6/chapt6_ws/build/fishbot_description -- -j5 -l5
+[0.556s] Invoked command in '/home/jj/chapt6/chapt6_ws/build/fishbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/jj/chapt6/chapt6_ws/build/fishbot_description -- -j5 -l5
+[0.560s] Invoking command in '/home/jj/chapt6/chapt6_ws/build/fishbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/jj/chapt6/chapt6_ws/build/fishbot_description
+[0.563s] -- Install configuration: ""
+[0.563s] -- Installing: /home/jj/chapt6/chapt6_ws/install/fishbot_description/share/fishbot_description/launch
+[0.563s] -- Installing: /home/jj/chapt6/chapt6_ws/install/fishbot_description/share/fishbot_description/launch/display_robot.launch.py
+[0.563s] -- Installing: /home/jj/chapt6/chapt6_ws/install/fishbot_description/share/fishbot_description/urdf
+[0.563s] -- Installing: /home/jj/chapt6/chapt6_ws/install/fishbot_description/share/fishbot_description/urdf/first_robot.gv
+[0.563s] -- Installing: /home/jj/chapt6/chapt6_ws/install/fishbot_description/share/fishbot_description/urdf/first_robot.pdf
+[0.563s] -- Installing: /home/jj/chapt6/chapt6_ws/install/fishbot_description/share/fishbot_description/urdf/first_robot.urdf
+[0.563s] -- Installing: /home/jj/chapt6/chapt6_ws/install/fishbot_description/share/ament_index/resource_index/package_run_dependencies/fishbot_description
+[0.564s] -- Installing: /home/jj/chapt6/chapt6_ws/install/fishbot_description/share/ament_index/resource_index/parent_prefix_path/fishbot_description
+[0.564s] -- Installing: /home/jj/chapt6/chapt6_ws/install/fishbot_description/share/fishbot_description/environment/ament_prefix_path.sh
+[0.564s] -- Installing: /home/jj/chapt6/chapt6_ws/install/fishbot_description/share/fishbot_description/environment/ament_prefix_path.dsv
+[0.564s] -- Installing: /home/jj/chapt6/chapt6_ws/install/fishbot_description/share/fishbot_description/environment/path.sh
+[0.564s] -- Installing: /home/jj/chapt6/chapt6_ws/install/fishbot_description/share/fishbot_description/environment/path.dsv
+[0.564s] -- Installing: /home/jj/chapt6/chapt6_ws/install/fishbot_description/share/fishbot_description/local_setup.bash
+[0.564s] -- Installing: /home/jj/chapt6/chapt6_ws/install/fishbot_description/share/fishbot_description/local_setup.sh
+[0.564s] -- Installing: /home/jj/chapt6/chapt6_ws/install/fishbot_description/share/fishbot_description/local_setup.zsh
+[0.564s] -- Installing: /home/jj/chapt6/chapt6_ws/install/fishbot_description/share/fishbot_description/local_setup.dsv
+[0.564s] -- Installing: /home/jj/chapt6/chapt6_ws/install/fishbot_description/share/fishbot_description/package.dsv
+[0.564s] -- Installing: /home/jj/chapt6/chapt6_ws/install/fishbot_description/share/ament_index/resource_index/packages/fishbot_description
+[0.564s] -- Installing: /home/jj/chapt6/chapt6_ws/install/fishbot_description/share/fishbot_description/cmake/fishbot_descriptionConfig.cmake
+[0.564s] -- Installing: /home/jj/chapt6/chapt6_ws/install/fishbot_description/share/fishbot_description/cmake/fishbot_descriptionConfig-version.cmake
+[0.564s] -- Installing: /home/jj/chapt6/chapt6_ws/install/fishbot_description/share/fishbot_description/package.xml
+[0.565s] Invoked command in '/home/jj/chapt6/chapt6_ws/build/fishbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/jj/chapt6/chapt6_ws/build/fishbot_description

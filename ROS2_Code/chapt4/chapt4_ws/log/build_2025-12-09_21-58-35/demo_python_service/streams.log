@@ -1,0 +1,22 @@
+[0.509s] Invoking command in '/home/jj/chapt4/chapt4_ws/src/demo_python_service': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/jj/chapt4/chapt4_ws/build/demo_python_service/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jj/chapt4/chapt4_ws/install/demo_python_service/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/demo_python_service build --build-base /home/jj/chapt4/chapt4_ws/build/demo_python_service/build install --record /home/jj/chapt4/chapt4_ws/build/demo_python_service/install.log --single-version-externally-managed install_data
+[0.712s] running egg_info
+[0.727s] writing ../../build/demo_python_service/demo_python_service.egg-info/PKG-INFO
+[0.728s] writing dependency_links to ../../build/demo_python_service/demo_python_service.egg-info/dependency_links.txt
+[0.728s] writing requirements to ../../build/demo_python_service/demo_python_service.egg-info/requires.txt
+[0.729s] writing top-level names to ../../build/demo_python_service/demo_python_service.egg-info/top_level.txt
+[0.751s] reading manifest file '../../build/demo_python_service/demo_python_service.egg-info/SOURCES.txt'
+[0.751s] adding license file 'LICENSE'
+[0.752s] writing manifest file '../../build/demo_python_service/demo_python_service.egg-info/SOURCES.txt'
+[0.752s] running build
+[0.752s] running build_py
+[0.753s] running install
+[0.757s] running install_lib
+[0.772s] running install_data
+[0.772s] creating /home/jj/chapt4/chapt4_ws/install/demo_python_service/share/demo_python_service/resource
+[0.772s] copying resource/default.jpg -> /home/jj/chapt4/chapt4_ws/install/demo_python_service/share/demo_python_service/resource
+[0.773s] running install_egg_info
+[0.790s] removing '/home/jj/chapt4/chapt4_ws/install/demo_python_service/lib/python3.12/site-packages/demo_python_service-0.0.0-py3.12.egg-info' (and everything under it)
+[0.790s] Copying ../../build/demo_python_service/demo_python_service.egg-info to /home/jj/chapt4/chapt4_ws/install/demo_python_service/lib/python3.12/site-packages/demo_python_service-0.0.0-py3.12.egg-info
+[0.790s] running install_scripts
+[0.877s] writing list of installed files to '/home/jj/chapt4/chapt4_ws/build/demo_python_service/install.log'
+[0.894s] Invoked command in '/home/jj/chapt4/chapt4_ws/src/demo_python_service' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/jj/chapt4/chapt4_ws/build/demo_python_service/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jj/chapt4/chapt4_ws/install/demo_python_service/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/demo_python_service build --build-base /home/jj/chapt4/chapt4_ws/build/demo_python_service/build install --record /home/jj/chapt4/chapt4_ws/build/demo_python_service/install.log --single-version-externally-managed install_data

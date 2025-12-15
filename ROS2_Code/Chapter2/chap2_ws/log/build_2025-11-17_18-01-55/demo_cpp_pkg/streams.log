@@ -1,0 +1,30 @@
+[0.008s] Invoking command in '/home/jj/ROS2_Code/Chapter2/chap2_ws/build/demo_cpp_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jj/ROS2_Code/Chapter2/chap2_ws/install/demo_python_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/jj/ROS2_Code/Chapter2/chap2_ws/build/demo_cpp_pkg -- -j5 -l5
+[0.043s] [ 12%] [32mBuilding CXX object CMakeFiles/learn_thread.dir/src/learn_thread.cpp.o[0m
+[0.044s] [ 37%] Built target learn_auto
+[0.046s] [ 62%] Built target cpp_node
+[0.052s] [ 87%] Built target person_node
+[2.722s] [100%] [32m[1mLinking CXX executable learn_thread[0m
+[2.806s] [100%] Built target learn_thread
+[2.810s] Invoked command in '/home/jj/ROS2_Code/Chapter2/chap2_ws/build/demo_cpp_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jj/ROS2_Code/Chapter2/chap2_ws/install/demo_python_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/jj/ROS2_Code/Chapter2/chap2_ws/build/demo_cpp_pkg -- -j5 -l5
+[2.814s] Invoking command in '/home/jj/ROS2_Code/Chapter2/chap2_ws/build/demo_cpp_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jj/ROS2_Code/Chapter2/chap2_ws/install/demo_python_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/jj/ROS2_Code/Chapter2/chap2_ws/build/demo_cpp_pkg
+[2.818s] -- Install configuration: ""
+[2.818s] -- Up-to-date: /home/jj/ROS2_Code/Chapter2/chap2_ws/install/demo_cpp_pkg/lib/demo_cpp_pkg/cpp_node
+[2.818s] -- Up-to-date: /home/jj/ROS2_Code/Chapter2/chap2_ws/install/demo_cpp_pkg/lib/demo_cpp_pkg/person_node
+[2.819s] -- Up-to-date: /home/jj/ROS2_Code/Chapter2/chap2_ws/install/demo_cpp_pkg/lib/demo_cpp_pkg/learn_auto
+[2.819s] -- Installing: /home/jj/ROS2_Code/Chapter2/chap2_ws/install/demo_cpp_pkg/lib/demo_cpp_pkg/learn_thread
+[2.820s] -- Up-to-date: /home/jj/ROS2_Code/Chapter2/chap2_ws/install/demo_cpp_pkg/share/ament_index/resource_index/package_run_dependencies/demo_cpp_pkg
+[2.820s] -- Up-to-date: /home/jj/ROS2_Code/Chapter2/chap2_ws/install/demo_cpp_pkg/share/ament_index/resource_index/parent_prefix_path/demo_cpp_pkg
+[2.820s] -- Up-to-date: /home/jj/ROS2_Code/Chapter2/chap2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/environment/ament_prefix_path.sh
+[2.820s] -- Up-to-date: /home/jj/ROS2_Code/Chapter2/chap2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/environment/ament_prefix_path.dsv
+[2.820s] -- Up-to-date: /home/jj/ROS2_Code/Chapter2/chap2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/environment/path.sh
+[2.820s] -- Up-to-date: /home/jj/ROS2_Code/Chapter2/chap2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/environment/path.dsv
+[2.820s] -- Up-to-date: /home/jj/ROS2_Code/Chapter2/chap2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/local_setup.bash
+[2.820s] -- Up-to-date: /home/jj/ROS2_Code/Chapter2/chap2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/local_setup.sh
+[2.820s] -- Up-to-date: /home/jj/ROS2_Code/Chapter2/chap2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/local_setup.zsh
+[2.820s] -- Up-to-date: /home/jj/ROS2_Code/Chapter2/chap2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/local_setup.dsv
+[2.821s] -- Installing: /home/jj/ROS2_Code/Chapter2/chap2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/package.dsv
+[2.821s] -- Up-to-date: /home/jj/ROS2_Code/Chapter2/chap2_ws/install/demo_cpp_pkg/share/ament_index/resource_index/packages/demo_cpp_pkg
+[2.821s] -- Up-to-date: /home/jj/ROS2_Code/Chapter2/chap2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/cmake/demo_cpp_pkgConfig.cmake
+[2.821s] -- Up-to-date: /home/jj/ROS2_Code/Chapter2/chap2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/cmake/demo_cpp_pkgConfig-version.cmake
+[2.821s] -- Up-to-date: /home/jj/ROS2_Code/Chapter2/chap2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/package.xml
+[2.822s] Invoked command in '/home/jj/ROS2_Code/Chapter2/chap2_ws/build/demo_cpp_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jj/ROS2_Code/Chapter2/chap2_ws/install/demo_python_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/jj/ROS2_Code/Chapter2/chap2_ws/build/demo_cpp_pkg

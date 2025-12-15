@@ -1,0 +1,9 @@
+[0.006s] Invoking command in '/home/jj/chapt4/chapt4_ws/build/demo_cpp_service': AMENT_PREFIX_PATH=/home/jj/chapt4/chapt4_ws/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jj/chapt4/chapt4_ws/install/chapt4_interfaces:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/jj/chapt4/chapt4_ws/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/jj/chapt4/chapt4_ws/install/chapt4_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/jj/chapt4/chapt4_ws/build/demo_cpp_service -- -j5 -l5
+[0.020s] [31mCMake Error at CMakeLists.txt:21:
+[0.020s]   Parse error.  Expected a newline, got identifier with text
+[0.020s]   "ament_target_dependencies".
+[0.020s] 
+[0.020s] [0m
+[0.020s] -- Configuring incomplete, errors occurred!
+[0.022s] gmake: *** [Makefile:267: cmake_check_build_system] Error 1
+[0.023s] Invoked command in '/home/jj/chapt4/chapt4_ws/build/demo_cpp_service' returned '2': AMENT_PREFIX_PATH=/home/jj/chapt4/chapt4_ws/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jj/chapt4/chapt4_ws/install/chapt4_interfaces:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/jj/chapt4/chapt4_ws/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/jj/chapt4/chapt4_ws/install/chapt4_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/jj/chapt4/chapt4_ws/build/demo_cpp_service -- -j5 -l5

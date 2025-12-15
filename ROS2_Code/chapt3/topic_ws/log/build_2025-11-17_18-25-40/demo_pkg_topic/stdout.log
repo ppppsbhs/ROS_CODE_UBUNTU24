@@ -1,0 +1,31 @@
+running egg_info
+creating ../../build/demo_pkg_topic/demo_pkg_topic.egg-info
+writing ../../build/demo_pkg_topic/demo_pkg_topic.egg-info/PKG-INFO
+writing dependency_links to ../../build/demo_pkg_topic/demo_pkg_topic.egg-info/dependency_links.txt
+writing requirements to ../../build/demo_pkg_topic/demo_pkg_topic.egg-info/requires.txt
+writing top-level names to ../../build/demo_pkg_topic/demo_pkg_topic.egg-info/top_level.txt
+writing manifest file '../../build/demo_pkg_topic/demo_pkg_topic.egg-info/SOURCES.txt'
+reading manifest file '../../build/demo_pkg_topic/demo_pkg_topic.egg-info/SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file '../../build/demo_pkg_topic/demo_pkg_topic.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/jj/chapt3/topic_ws/build/demo_pkg_topic/build
+creating /home/jj/chapt3/topic_ws/build/demo_pkg_topic/build/lib
+creating /home/jj/chapt3/topic_ws/build/demo_pkg_topic/build/lib/demo_pkg_topic
+copying demo_pkg_topic/__init__.py -> /home/jj/chapt3/topic_ws/build/demo_pkg_topic/build/lib/demo_pkg_topic
+running install
+running install_lib
+creating /home/jj/chapt3/topic_ws/install/demo_pkg_topic/lib/python3.12/site-packages/demo_pkg_topic
+copying /home/jj/chapt3/topic_ws/build/demo_pkg_topic/build/lib/demo_pkg_topic/__init__.py -> /home/jj/chapt3/topic_ws/install/demo_pkg_topic/lib/python3.12/site-packages/demo_pkg_topic
+byte-compiling /home/jj/chapt3/topic_ws/install/demo_pkg_topic/lib/python3.12/site-packages/demo_pkg_topic/__init__.py to __init__.cpython-312.pyc
+running install_data
+creating /home/jj/chapt3/topic_ws/install/demo_pkg_topic/share/ament_index
+creating /home/jj/chapt3/topic_ws/install/demo_pkg_topic/share/ament_index/resource_index
+creating /home/jj/chapt3/topic_ws/install/demo_pkg_topic/share/ament_index/resource_index/packages
+copying resource/demo_pkg_topic -> /home/jj/chapt3/topic_ws/install/demo_pkg_topic/share/ament_index/resource_index/packages
+copying package.xml -> /home/jj/chapt3/topic_ws/install/demo_pkg_topic/share/demo_pkg_topic
+running install_egg_info
+Copying ../../build/demo_pkg_topic/demo_pkg_topic.egg-info to /home/jj/chapt3/topic_ws/install/demo_pkg_topic/lib/python3.12/site-packages/demo_pkg_topic-0.0.0-py3.12.egg-info
+running install_scripts
+writing list of installed files to '/home/jj/chapt3/topic_ws/build/demo_pkg_topic/install.log'

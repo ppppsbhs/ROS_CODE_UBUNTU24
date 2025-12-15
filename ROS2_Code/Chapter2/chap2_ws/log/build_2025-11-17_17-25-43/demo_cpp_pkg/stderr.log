@@ -1,0 +1,9 @@
+[01m[K/home/jj/ROS2_Code/Chapter2/chap2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:[m[K In member function ‘[01m[Kvoid Download::[01;32m[Kdownload[m[K(const std::string&, const std::string&, const std::function<void(const std::__cxx11::basic_string<char>&, const std::__cxx11::basic_string<char>&)>&)[m[K’:
+[01m[K/home/jj/ROS2_Code/Chapter2/chap2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:50:[m[K [01;35m[Kwarning: [m[Kthe address of ‘[01m[Kstd::thread::id std::this_thread::[01;32m[Kget_id[m[K()[m[K’ will never be NULL [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Waddress-Waddress]8;;[m[K]
+   15 |             std::cout<<"线程"<<[01;35m[Kstd::this_thread::get_id[m[K<<std::endl;
+      |                                [01;35m[K~~~~~~~~~~~~~~~~~~^~~~~~[m[K
+In file included from [01m[K/usr/include/c++/13/thread:45[m[K,
+                 from [01m[K/home/jj/ROS2_Code/Chapter2/chap2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:2[m[K:
+[01m[K/usr/include/c++/13/bits/std_thread.h:350:5:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::thread::id std::this_thread::[01;32m[Kget_id[m[K()[m[K’ declared here
+  350 |     [01;36m[Kget_id[m[K() noexcept
+      |     [01;36m[K^~~~~~[m[K

@@ -1,0 +1,40 @@
+[0.007s] Invoking command in '/home/jj/chapt5/chapt5_ws/build/demo_cpp_tf': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jj/chapt5/chapt5_ws/install/demo_python_tf:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/jj/chapt5/chapt5_ws/build/demo_cpp_tf -- -j5 -l5
+[0.039s] [ 50%] [32mBuilding CXX object CMakeFiles/static_tf_broadcaster.dir/src/static_tf_broadcaster.cpp.o[0m
+[1.063s] In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[1.064s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+[1.064s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+[1.064s]                  from [01m[K/home/jj/chapt5/chapt5_ws/src/demo_cpp_tf/src/static_tf_broadcaster.cpp:1[m[K:
+[1.064s] [01m[K/home/jj/chapt5/chapt5_ws/src/demo_cpp_tf/src/static_tf_broadcaster.cpp:[m[K In member function ‘[01m[Kvoid StaticTFBroadcaster::[01;32m[Kpublish_tf[m[K()[m[K’:
+[1.064s] [01m[K/home/jj/chapt5/chapt5_ws/src/demo_cpp_tf/src/static_tf_broadcaster.cpp:32:41:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Kgeometry_msgs::msg::Transform_<std::allocator<void> >::_translation_type[m[K’ {aka ‘[01m[Kgeometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[1.064s]    32 |         RCLCPP_INFO(this->get_logger(), [01;35m[K"%d"[m[K,[32m[Ktransform.transform.translation[m[K);
+[1.064s]       |                                         [01;35m[K^~~~[m[K [32m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.064s]       |                                                                  [32m[K|[m[K
+[1.064s]       |                                                                  [32m[Kgeometry_msgs::msg::Transform_<std::allocator<void> >::_translation_type {aka geometry_msgs::msg::Vector3_<std::allocator<void> >}[m[K
+[1.064s] [01m[K/home/jj/chapt5/chapt5_ws/src/demo_cpp_tf/src/static_tf_broadcaster.cpp:32:43:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[1.064s]    32 |         RCLCPP_INFO(this->get_logger(), "[01;36m[K%d[m[K",transform.transform.translation);
+[1.064s]       |                                          [01;36m[K~^[m[K
+[1.064s]       |                                           [01;36m[K|[m[K
+[1.064s]       |                                           [01;36m[Kint[m[K
+[1.981s] [100%] [32m[1mLinking CXX executable static_tf_broadcaster[0m
+[2.062s] [100%] Built target static_tf_broadcaster
+[2.067s] Invoked command in '/home/jj/chapt5/chapt5_ws/build/demo_cpp_tf' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jj/chapt5/chapt5_ws/install/demo_python_tf:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/jj/chapt5/chapt5_ws/build/demo_cpp_tf -- -j5 -l5
+[2.071s] Invoking command in '/home/jj/chapt5/chapt5_ws/build/demo_cpp_tf': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jj/chapt5/chapt5_ws/install/demo_python_tf:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/jj/chapt5/chapt5_ws/build/demo_cpp_tf
+[2.074s] -- Install configuration: ""
+[2.074s] -- Installing: /home/jj/chapt5/chapt5_ws/install/demo_cpp_tf/lib/demo_cpp_tf/static_tf_broadcaster
+[2.074s] -- Set non-toolchain portion of runtime path of "/home/jj/chapt5/chapt5_ws/install/demo_cpp_tf/lib/demo_cpp_tf/static_tf_broadcaster" to ""
+[2.074s] -- Up-to-date: /home/jj/chapt5/chapt5_ws/install/demo_cpp_tf/share/ament_index/resource_index/package_run_dependencies/demo_cpp_tf
+[2.075s] -- Up-to-date: /home/jj/chapt5/chapt5_ws/install/demo_cpp_tf/share/ament_index/resource_index/parent_prefix_path/demo_cpp_tf
+[2.075s] -- Up-to-date: /home/jj/chapt5/chapt5_ws/install/demo_cpp_tf/share/demo_cpp_tf/environment/ament_prefix_path.sh
+[2.075s] -- Up-to-date: /home/jj/chapt5/chapt5_ws/install/demo_cpp_tf/share/demo_cpp_tf/environment/ament_prefix_path.dsv
+[2.075s] -- Up-to-date: /home/jj/chapt5/chapt5_ws/install/demo_cpp_tf/share/demo_cpp_tf/environment/path.sh
+[2.075s] -- Up-to-date: /home/jj/chapt5/chapt5_ws/install/demo_cpp_tf/share/demo_cpp_tf/environment/path.dsv
+[2.075s] -- Up-to-date: /home/jj/chapt5/chapt5_ws/install/demo_cpp_tf/share/demo_cpp_tf/local_setup.bash
+[2.075s] -- Up-to-date: /home/jj/chapt5/chapt5_ws/install/demo_cpp_tf/share/demo_cpp_tf/local_setup.sh
+[2.075s] -- Up-to-date: /home/jj/chapt5/chapt5_ws/install/demo_cpp_tf/share/demo_cpp_tf/local_setup.zsh
+[2.075s] -- Up-to-date: /home/jj/chapt5/chapt5_ws/install/demo_cpp_tf/share/demo_cpp_tf/local_setup.dsv
+[2.075s] -- Installing: /home/jj/chapt5/chapt5_ws/install/demo_cpp_tf/share/demo_cpp_tf/package.dsv
+[2.075s] -- Up-to-date: /home/jj/chapt5/chapt5_ws/install/demo_cpp_tf/share/ament_index/resource_index/packages/demo_cpp_tf
+[2.075s] -- Up-to-date: /home/jj/chapt5/chapt5_ws/install/demo_cpp_tf/share/demo_cpp_tf/cmake/demo_cpp_tfConfig.cmake
+[2.075s] -- Up-to-date: /home/jj/chapt5/chapt5_ws/install/demo_cpp_tf/share/demo_cpp_tf/cmake/demo_cpp_tfConfig-version.cmake
+[2.075s] -- Up-to-date: /home/jj/chapt5/chapt5_ws/install/demo_cpp_tf/share/demo_cpp_tf/package.xml
+[2.076s] Invoked command in '/home/jj/chapt5/chapt5_ws/build/demo_cpp_tf' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jj/chapt5/chapt5_ws/install/demo_python_tf:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/jj/chapt5/chapt5_ws/build/demo_cpp_tf

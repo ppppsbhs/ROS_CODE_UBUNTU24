@@ -1,0 +1,5 @@
+  File "/home/jj/ROS2_Code/Chapter2/chap2_ws/install/demo_python_pkg/lib/python3.12/site-packages/demo_python_pkg/Writer_node.py", line 10
+    node.eat('ManTou')from demo_python_pkg.person_node import PersonNode
+                      ^^^^
+SyntaxError: invalid syntax
+

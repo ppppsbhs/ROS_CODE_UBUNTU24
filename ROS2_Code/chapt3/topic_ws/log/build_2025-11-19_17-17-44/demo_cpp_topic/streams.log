@@ -1,0 +1,30 @@
+[0.008s] Invoking command in '/home/jj/ROS2_Code/chapt3/topic_ws/build/demo_cpp_topic': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/jj/ROS2_Code/chapt3/topic_ws/build/demo_cpp_topic -- -j5 -l5
+[0.029s] [ 50%] [32mBuilding CXX object CMakeFiles/turtle_circle.dir/src/turtle_circle.cpp.o[0m
+[1.112s] [01m[K/home/jj/ROS2_Code/chapt3/topic_ws/src/demo_cpp_topic/src/turtle_circle.cpp:[m[K In function ‘[01m[Kint[01;32m[K main[m[K(int, char**)[m[K’:
+[1.112s] [01m[K/home/jj/ROS2_Code/chapt3/topic_ws/src/demo_cpp_topic/src/turtle_circle.cpp:33:13:[m[K [01;35m[Kwarning: [m[Kstatement is a reference, not call, to function ‘[01m[Krclcpp::shutdown[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Waddress-Waddress]8;;[m[K]
+[1.112s]    33 |     [01;35m[Krclcpp::shutdown[m[K;
+[1.112s]       |     [01;35m[K~~~~~~~~^~~~~~~~[m[K
+[1.112s] [01m[K/home/jj/ROS2_Code/chapt3/topic_ws/src/demo_cpp_topic/src/turtle_circle.cpp:33:13:[m[K [01;35m[Kwarning: [m[Kstatement has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+[2.109s] [100%] [32m[1mLinking CXX executable turtle_circle[0m
+[2.194s] [100%] Built target turtle_circle
+[2.199s] Invoked command in '/home/jj/ROS2_Code/chapt3/topic_ws/build/demo_cpp_topic' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/jj/ROS2_Code/chapt3/topic_ws/build/demo_cpp_topic -- -j5 -l5
+[2.204s] Invoking command in '/home/jj/ROS2_Code/chapt3/topic_ws/build/demo_cpp_topic': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/jj/ROS2_Code/chapt3/topic_ws/build/demo_cpp_topic
+[2.208s] -- Install configuration: ""
+[2.208s] -- Installing: /home/jj/ROS2_Code/chapt3/topic_ws/install/demo_cpp_topic/lib/demo_cpp_topic/turtle_circle
+[2.209s] -- Set non-toolchain portion of runtime path of "/home/jj/ROS2_Code/chapt3/topic_ws/install/demo_cpp_topic/lib/demo_cpp_topic/turtle_circle" to ""
+[2.209s] -- Installing: /home/jj/ROS2_Code/chapt3/topic_ws/install/demo_cpp_topic/share/ament_index/resource_index/package_run_dependencies/demo_cpp_topic
+[2.209s] -- Installing: /home/jj/ROS2_Code/chapt3/topic_ws/install/demo_cpp_topic/share/ament_index/resource_index/parent_prefix_path/demo_cpp_topic
+[2.209s] -- Installing: /home/jj/ROS2_Code/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/environment/ament_prefix_path.sh
+[2.209s] -- Installing: /home/jj/ROS2_Code/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/environment/ament_prefix_path.dsv
+[2.209s] -- Installing: /home/jj/ROS2_Code/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/environment/path.sh
+[2.209s] -- Installing: /home/jj/ROS2_Code/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/environment/path.dsv
+[2.209s] -- Installing: /home/jj/ROS2_Code/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/local_setup.bash
+[2.209s] -- Installing: /home/jj/ROS2_Code/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/local_setup.sh
+[2.209s] -- Installing: /home/jj/ROS2_Code/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/local_setup.zsh
+[2.209s] -- Installing: /home/jj/ROS2_Code/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/local_setup.dsv
+[2.209s] -- Installing: /home/jj/ROS2_Code/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/package.dsv
+[2.209s] -- Installing: /home/jj/ROS2_Code/chapt3/topic_ws/install/demo_cpp_topic/share/ament_index/resource_index/packages/demo_cpp_topic
+[2.209s] -- Installing: /home/jj/ROS2_Code/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/cmake/demo_cpp_topicConfig.cmake
+[2.209s] -- Installing: /home/jj/ROS2_Code/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/cmake/demo_cpp_topicConfig-version.cmake
+[2.209s] -- Installing: /home/jj/ROS2_Code/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/package.xml
+[2.210s] Invoked command in '/home/jj/ROS2_Code/chapt3/topic_ws/build/demo_cpp_topic' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/jj/ROS2_Code/chapt3/topic_ws/build/demo_cpp_topic

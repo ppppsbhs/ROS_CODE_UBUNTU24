@@ -1,0 +1,25 @@
+[0.012s] Invoking command in '/home/jj/ROS2_Code/chapt3/topic_ws/build/demo_cpp_topic': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/jj/ROS2_Code/chapt3/topic_ws/build/demo_cpp_topic -- -j5 -l5
+[0.046s] [ 50%] [32mBuilding CXX object CMakeFiles/turtle_circle.dir/src/turtle_circle.cpp.o[0m
+[2.094s] [100%] [32m[1mLinking CXX executable turtle_circle[0m
+[2.177s] [100%] Built target turtle_circle
+[2.181s] Invoked command in '/home/jj/ROS2_Code/chapt3/topic_ws/build/demo_cpp_topic' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/jj/ROS2_Code/chapt3/topic_ws/build/demo_cpp_topic -- -j5 -l5
+[2.185s] Invoking command in '/home/jj/ROS2_Code/chapt3/topic_ws/build/demo_cpp_topic': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/jj/ROS2_Code/chapt3/topic_ws/build/demo_cpp_topic
+[2.191s] -- Install configuration: ""
+[2.191s] -- Installing: /home/jj/ROS2_Code/chapt3/topic_ws/install/demo_cpp_topic/lib/demo_cpp_topic/turtle_circle
+[2.191s] -- Set non-toolchain portion of runtime path of "/home/jj/ROS2_Code/chapt3/topic_ws/install/demo_cpp_topic/lib/demo_cpp_topic/turtle_circle" to ""
+[2.191s] -- Up-to-date: /home/jj/ROS2_Code/chapt3/topic_ws/install/demo_cpp_topic/share/ament_index/resource_index/package_run_dependencies/demo_cpp_topic
+[2.191s] -- Up-to-date: /home/jj/ROS2_Code/chapt3/topic_ws/install/demo_cpp_topic/share/ament_index/resource_index/parent_prefix_path/demo_cpp_topic
+[2.191s] -- Up-to-date: /home/jj/ROS2_Code/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/environment/ament_prefix_path.sh
+[2.191s] -- Up-to-date: /home/jj/ROS2_Code/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/environment/ament_prefix_path.dsv
+[2.191s] -- Up-to-date: /home/jj/ROS2_Code/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/environment/path.sh
+[2.191s] -- Up-to-date: /home/jj/ROS2_Code/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/environment/path.dsv
+[2.191s] -- Up-to-date: /home/jj/ROS2_Code/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/local_setup.bash
+[2.191s] -- Up-to-date: /home/jj/ROS2_Code/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/local_setup.sh
+[2.192s] -- Up-to-date: /home/jj/ROS2_Code/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/local_setup.zsh
+[2.192s] -- Up-to-date: /home/jj/ROS2_Code/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/local_setup.dsv
+[2.192s] -- Installing: /home/jj/ROS2_Code/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/package.dsv
+[2.192s] -- Up-to-date: /home/jj/ROS2_Code/chapt3/topic_ws/install/demo_cpp_topic/share/ament_index/resource_index/packages/demo_cpp_topic
+[2.192s] -- Up-to-date: /home/jj/ROS2_Code/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/cmake/demo_cpp_topicConfig.cmake
+[2.192s] -- Up-to-date: /home/jj/ROS2_Code/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/cmake/demo_cpp_topicConfig-version.cmake
+[2.192s] -- Up-to-date: /home/jj/ROS2_Code/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/package.xml
+[2.193s] Invoked command in '/home/jj/ROS2_Code/chapt3/topic_ws/build/demo_cpp_topic' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/jj/ROS2_Code/chapt3/topic_ws/build/demo_cpp_topic

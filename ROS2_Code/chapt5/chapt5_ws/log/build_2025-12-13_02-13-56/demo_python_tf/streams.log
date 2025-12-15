@@ -1,0 +1,26 @@
+[0.567s] Invoking command in '/home/jj/chapt5/chapt5_ws/src/demo_python_tf': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/jj/chapt5/chapt5_ws/build/demo_python_tf/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jj/chapt5/chapt5_ws/install/demo_python_tf/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/demo_python_tf build --build-base /home/jj/chapt5/chapt5_ws/build/demo_python_tf/build install --record /home/jj/chapt5/chapt5_ws/build/demo_python_tf/install.log --single-version-externally-managed install_data
+[0.754s] running egg_info
+[0.761s] writing ../../build/demo_python_tf/demo_python_tf.egg-info/PKG-INFO
+[0.762s] writing dependency_links to ../../build/demo_python_tf/demo_python_tf.egg-info/dependency_links.txt
+[0.762s] writing entry points to ../../build/demo_python_tf/demo_python_tf.egg-info/entry_points.txt
+[0.762s] writing requirements to ../../build/demo_python_tf/demo_python_tf.egg-info/requires.txt
+[0.762s] writing top-level names to ../../build/demo_python_tf/demo_python_tf.egg-info/top_level.txt
+[0.781s] reading manifest file '../../build/demo_python_tf/demo_python_tf.egg-info/SOURCES.txt'
+[0.781s] adding license file 'LICENSE'
+[0.782s] writing manifest file '../../build/demo_python_tf/demo_python_tf.egg-info/SOURCES.txt'
+[0.782s] running build
+[0.782s] running build_py
+[0.782s] copying demo_python_tf/dynamic_tf_broadcaster.py -> /home/jj/chapt5/chapt5_ws/build/demo_python_tf/build/lib/demo_python_tf
+[0.782s] running install
+[0.785s] running install_lib
+[0.795s] copying /home/jj/chapt5/chapt5_ws/build/demo_python_tf/build/lib/demo_python_tf/dynamic_tf_broadcaster.py -> /home/jj/chapt5/chapt5_ws/install/demo_python_tf/lib/python3.12/site-packages/demo_python_tf
+[0.795s] byte-compiling /home/jj/chapt5/chapt5_ws/install/demo_python_tf/lib/python3.12/site-packages/demo_python_tf/dynamic_tf_broadcaster.py to dynamic_tf_broadcaster.cpython-312.pyc
+[0.795s] running install_data
+[0.795s] running install_egg_info
+[0.805s] removing '/home/jj/chapt5/chapt5_ws/install/demo_python_tf/lib/python3.12/site-packages/demo_python_tf-0.0.0-py3.12.egg-info' (and everything under it)
+[0.805s] Copying ../../build/demo_python_tf/demo_python_tf.egg-info to /home/jj/chapt5/chapt5_ws/install/demo_python_tf/lib/python3.12/site-packages/demo_python_tf-0.0.0-py3.12.egg-info
+[0.806s] running install_scripts
+[0.883s] Installing dynamic_tf_broadcaster script to /home/jj/chapt5/chapt5_ws/install/demo_python_tf/lib/demo_python_tf
+[0.883s] Installing static_tf_broadtest script to /home/jj/chapt5/chapt5_ws/install/demo_python_tf/lib/demo_python_tf
+[0.883s] writing list of installed files to '/home/jj/chapt5/chapt5_ws/build/demo_python_tf/install.log'
+[0.900s] Invoked command in '/home/jj/chapt5/chapt5_ws/src/demo_python_tf' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/jj/chapt5/chapt5_ws/build/demo_python_tf/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jj/chapt5/chapt5_ws/install/demo_python_tf/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/demo_python_tf build --build-base /home/jj/chapt5/chapt5_ws/build/demo_python_tf/build install --record /home/jj/chapt5/chapt5_ws/build/demo_python_tf/install.log --single-version-externally-managed install_data

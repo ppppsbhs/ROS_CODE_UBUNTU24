@@ -1,0 +1,33 @@
+[0.569s] Invoking command in '/home/jj/chapt3/topic_ws/src/demo_pkg_topic': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/jj/chapt3/topic_ws/build/demo_pkg_topic/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jj/chapt3/topic_ws/install/demo_pkg_topic/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/demo_pkg_topic build --build-base /home/jj/chapt3/topic_ws/build/demo_pkg_topic/build install --record /home/jj/chapt3/topic_ws/build/demo_pkg_topic/install.log --single-version-externally-managed install_data
+[0.718s] running egg_info
+[0.718s] creating ../../build/demo_pkg_topic/demo_pkg_topic.egg-info
+[0.724s] writing ../../build/demo_pkg_topic/demo_pkg_topic.egg-info/PKG-INFO
+[0.724s] writing dependency_links to ../../build/demo_pkg_topic/demo_pkg_topic.egg-info/dependency_links.txt
+[0.724s] writing requirements to ../../build/demo_pkg_topic/demo_pkg_topic.egg-info/requires.txt
+[0.724s] writing top-level names to ../../build/demo_pkg_topic/demo_pkg_topic.egg-info/top_level.txt
+[0.724s] writing manifest file '../../build/demo_pkg_topic/demo_pkg_topic.egg-info/SOURCES.txt'
+[0.739s] reading manifest file '../../build/demo_pkg_topic/demo_pkg_topic.egg-info/SOURCES.txt'
+[0.739s] adding license file 'LICENSE'
+[0.739s] writing manifest file '../../build/demo_pkg_topic/demo_pkg_topic.egg-info/SOURCES.txt'
+[0.739s] running build
+[0.740s] running build_py
+[0.740s] creating /home/jj/chapt3/topic_ws/build/demo_pkg_topic/build
+[0.740s] creating /home/jj/chapt3/topic_ws/build/demo_pkg_topic/build/lib
+[0.740s] creating /home/jj/chapt3/topic_ws/build/demo_pkg_topic/build/lib/demo_pkg_topic
+[0.740s] copying demo_pkg_topic/__init__.py -> /home/jj/chapt3/topic_ws/build/demo_pkg_topic/build/lib/demo_pkg_topic
+[0.740s] running install
+[0.743s] running install_lib
+[0.751s] creating /home/jj/chapt3/topic_ws/install/demo_pkg_topic/lib/python3.12/site-packages/demo_pkg_topic
+[0.751s] copying /home/jj/chapt3/topic_ws/build/demo_pkg_topic/build/lib/demo_pkg_topic/__init__.py -> /home/jj/chapt3/topic_ws/install/demo_pkg_topic/lib/python3.12/site-packages/demo_pkg_topic
+[0.751s] byte-compiling /home/jj/chapt3/topic_ws/install/demo_pkg_topic/lib/python3.12/site-packages/demo_pkg_topic/__init__.py to __init__.cpython-312.pyc
+[0.751s] running install_data
+[0.751s] creating /home/jj/chapt3/topic_ws/install/demo_pkg_topic/share/ament_index
+[0.751s] creating /home/jj/chapt3/topic_ws/install/demo_pkg_topic/share/ament_index/resource_index
+[0.751s] creating /home/jj/chapt3/topic_ws/install/demo_pkg_topic/share/ament_index/resource_index/packages
+[0.751s] copying resource/demo_pkg_topic -> /home/jj/chapt3/topic_ws/install/demo_pkg_topic/share/ament_index/resource_index/packages
+[0.751s] copying package.xml -> /home/jj/chapt3/topic_ws/install/demo_pkg_topic/share/demo_pkg_topic
+[0.751s] running install_egg_info
+[0.759s] Copying ../../build/demo_pkg_topic/demo_pkg_topic.egg-info to /home/jj/chapt3/topic_ws/install/demo_pkg_topic/lib/python3.12/site-packages/demo_pkg_topic-0.0.0-py3.12.egg-info
+[0.759s] running install_scripts
+[0.817s] writing list of installed files to '/home/jj/chapt3/topic_ws/build/demo_pkg_topic/install.log'
+[0.831s] Invoked command in '/home/jj/chapt3/topic_ws/src/demo_pkg_topic' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/jj/chapt3/topic_ws/build/demo_pkg_topic/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jj/chapt3/topic_ws/install/demo_pkg_topic/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/demo_pkg_topic build --build-base /home/jj/chapt3/topic_ws/build/demo_pkg_topic/build install --record /home/jj/chapt3/topic_ws/build/demo_pkg_topic/install.log --single-version-externally-managed install_data

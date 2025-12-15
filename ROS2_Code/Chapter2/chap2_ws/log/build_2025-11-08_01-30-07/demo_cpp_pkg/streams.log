@@ -1,0 +1,36 @@
+[0.007s] Invoking command in '/home/jj/ROS2_Code/Chapter2/chap2_ws/build/demo_cpp_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jj/ROS2_Code/Chapter2/chap2_ws/install/demo_python_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/jj/ROS2_Code/Chapter2/chap2_ws/build/demo_cpp_pkg -- -j5 -l5
+[0.019s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.121s] -- Found rclcpp: 28.1.12 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.132s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.137s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.143s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.149s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.177s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.178s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.207s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.236s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.283s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.283s] -- Configured cppcheck include dirs: 
+[0.283s] -- Configured cppcheck exclude dirs and/or files: 
+[0.283s] -- Added test 'lint_cmake' to check CMake code style
+[0.286s] -- Added test 'uncrustify' to check C / C++ code style
+[0.286s] -- Configured uncrustify additional arguments: 
+[0.286s] -- Added test 'xmllint' to check XML markup files
+[0.286s] -- Configuring done (0.3s)
+[0.288s] [31mCMake Error at CMakeLists.txt:17 (add_executable):
+[0.288s]   Cannot find source file:
+[0.288s] 
+[0.288s]     src/learn_node.cpp
+[0.288s] 
+[0.288s]   Tried extensions .c .C .c++ .cc .cpp .cxx .cu .mpp .m .M .mm .ixx .cppm
+[0.288s]   .ccm .cxxm .c++m .h .hh .h++ .hm .hpp .hxx .in .txx .f .F .for .f77 .f90
+[0.288s]   .f95 .f03 .hip .ispc
+[0.288s] 
+[0.288s] [0m
+[0.289s] [31mCMake Error at CMakeLists.txt:17 (add_executable):
+[0.289s]   No SOURCES given to target: learn_node
+[0.289s] 
+[0.289s] [0m
+[0.289s] [0mCMake Generate step failed.  Build files cannot be regenerated correctly.[0m
+[0.292s] gmake: *** [Makefile:308: cmake_check_build_system] Error 1
+[0.293s] Invoked command in '/home/jj/ROS2_Code/Chapter2/chap2_ws/build/demo_cpp_pkg' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jj/ROS2_Code/Chapter2/chap2_ws/install/demo_python_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/jj/ROS2_Code/Chapter2/chap2_ws/build/demo_cpp_pkg -- -j5 -l5

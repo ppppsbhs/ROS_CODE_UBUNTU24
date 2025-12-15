@@ -1,0 +1,24 @@
+running egg_info
+writing ../../build/demo_pkg_topic/demo_pkg_topic.egg-info/PKG-INFO
+writing dependency_links to ../../build/demo_pkg_topic/demo_pkg_topic.egg-info/dependency_links.txt
+writing entry points to ../../build/demo_pkg_topic/demo_pkg_topic.egg-info/entry_points.txt
+writing requirements to ../../build/demo_pkg_topic/demo_pkg_topic.egg-info/requires.txt
+writing top-level names to ../../build/demo_pkg_topic/demo_pkg_topic.egg-info/top_level.txt
+reading manifest file '../../build/demo_pkg_topic/demo_pkg_topic.egg-info/SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file '../../build/demo_pkg_topic/demo_pkg_topic.egg-info/SOURCES.txt'
+running build
+running build_py
+copying demo_pkg_topic/novel_sub_node.py -> /home/jj/ROS2_Code/chapt3/topic_ws/build/demo_pkg_topic/build/lib/demo_pkg_topic
+running install
+running install_lib
+copying /home/jj/ROS2_Code/chapt3/topic_ws/build/demo_pkg_topic/build/lib/demo_pkg_topic/novel_sub_node.py -> /home/jj/ROS2_Code/chapt3/topic_ws/install/demo_pkg_topic/lib/python3.12/site-packages/demo_pkg_topic
+byte-compiling /home/jj/ROS2_Code/chapt3/topic_ws/install/demo_pkg_topic/lib/python3.12/site-packages/demo_pkg_topic/novel_sub_node.py to novel_sub_node.cpython-312.pyc
+running install_data
+running install_egg_info
+removing '/home/jj/ROS2_Code/chapt3/topic_ws/install/demo_pkg_topic/lib/python3.12/site-packages/demo_pkg_topic-0.0.0-py3.12.egg-info' (and everything under it)
+Copying ../../build/demo_pkg_topic/demo_pkg_topic.egg-info to /home/jj/ROS2_Code/chapt3/topic_ws/install/demo_pkg_topic/lib/python3.12/site-packages/demo_pkg_topic-0.0.0-py3.12.egg-info
+running install_scripts
+Installing novel_pub_node script to /home/jj/ROS2_Code/chapt3/topic_ws/install/demo_pkg_topic/lib/demo_pkg_topic
+Installing novel_sub_node script to /home/jj/ROS2_Code/chapt3/topic_ws/install/demo_pkg_topic/lib/demo_pkg_topic
+writing list of installed files to '/home/jj/ROS2_Code/chapt3/topic_ws/build/demo_pkg_topic/install.log'

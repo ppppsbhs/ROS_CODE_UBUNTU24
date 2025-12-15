@@ -1,0 +1,51 @@
+[0.005s] Invoking command in '/home/jj/chapt4/chapt4_ws/build/demo_cpp_service': AMENT_PREFIX_PATH=/home/jj/chapt4/chapt4_ws/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jj/chapt4/chapt4_ws/install/chapt4_interfaces:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/jj/chapt4/chapt4_ws/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/jj/chapt4/chapt4_ws/install/chapt4_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/jj/chapt4/chapt4_ws/build/demo_cpp_service -- -j5 -l5
+[0.027s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.152s] -- Found chapt4_interfaces: 0.0.0 (/home/jj/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/cmake)
+[0.175s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.186s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.196s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.205s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.264s] -- Found rclcpp: 28.1.12 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.289s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.290s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.335s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.372s] -- Found turtlesim: 1.8.3 (/opt/ros/jazzy/share/turtlesim/cmake)
+[0.405s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.460s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.460s] -- Configured cppcheck include dirs: 
+[0.460s] -- Configured cppcheck exclude dirs and/or files: 
+[0.460s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.460s] -- Configured 'flake8' exclude dirs and/or files: 
+[0.461s] -- Added test 'lint_cmake' to check CMake code style
+[0.461s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.461s] -- Added test 'uncrustify' to check C / C++ code style
+[0.461s] -- Configured uncrustify additional arguments: 
+[0.462s] -- Added test 'xmllint' to check XML markup files
+[0.462s] -- Configuring done (0.4s)
+[0.479s] -- Generating done (0.0s)
+[0.479s] -- Build files have been written to: /home/jj/chapt4/chapt4_ws/build/demo_cpp_service
+[0.504s] [ 50%] Built target patrol_client
+[0.504s] [100%] Built target turtle_control
+[0.510s] Invoked command in '/home/jj/chapt4/chapt4_ws/build/demo_cpp_service' returned '0': AMENT_PREFIX_PATH=/home/jj/chapt4/chapt4_ws/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jj/chapt4/chapt4_ws/install/chapt4_interfaces:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/jj/chapt4/chapt4_ws/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/jj/chapt4/chapt4_ws/install/chapt4_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/jj/chapt4/chapt4_ws/build/demo_cpp_service -- -j5 -l5
+[0.510s] Invoking command in '/home/jj/chapt4/chapt4_ws/build/demo_cpp_service': AMENT_PREFIX_PATH=/home/jj/chapt4/chapt4_ws/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jj/chapt4/chapt4_ws/install/chapt4_interfaces:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/jj/chapt4/chapt4_ws/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/jj/chapt4/chapt4_ws/install/chapt4_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/jj/chapt4/chapt4_ws/build/demo_cpp_service
+[0.514s] -- Install configuration: ""
+[0.514s] -- Up-to-date: /home/jj/chapt4/chapt4_ws/install/demo_cpp_service/lib/demo_cpp_service/turtle_control
+[0.515s] -- Up-to-date: /home/jj/chapt4/chapt4_ws/install/demo_cpp_service/lib/demo_cpp_service/patrol_client
+[0.515s] -- Installing: /home/jj/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/launch
+[0.515s] -- Installing: /home/jj/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/launch/demo.launch.py
+[0.515s] -- Up-to-date: /home/jj/chapt4/chapt4_ws/install/demo_cpp_service/share/ament_index/resource_index/package_run_dependencies/demo_cpp_service
+[0.515s] -- Up-to-date: /home/jj/chapt4/chapt4_ws/install/demo_cpp_service/share/ament_index/resource_index/parent_prefix_path/demo_cpp_service
+[0.515s] -- Up-to-date: /home/jj/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/environment/ament_prefix_path.sh
+[0.515s] -- Up-to-date: /home/jj/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/environment/ament_prefix_path.dsv
+[0.515s] -- Up-to-date: /home/jj/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/environment/path.sh
+[0.515s] -- Up-to-date: /home/jj/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/environment/path.dsv
+[0.515s] -- Up-to-date: /home/jj/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/local_setup.bash
+[0.515s] -- Up-to-date: /home/jj/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/local_setup.sh
+[0.515s] -- Up-to-date: /home/jj/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/local_setup.zsh
+[0.515s] -- Up-to-date: /home/jj/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/local_setup.dsv
+[0.515s] -- Installing: /home/jj/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/package.dsv
+[0.515s] -- Up-to-date: /home/jj/chapt4/chapt4_ws/install/demo_cpp_service/share/ament_index/resource_index/packages/demo_cpp_service
+[0.515s] -- Up-to-date: /home/jj/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/cmake/demo_cpp_serviceConfig.cmake
+[0.515s] -- Up-to-date: /home/jj/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/cmake/demo_cpp_serviceConfig-version.cmake
+[0.515s] -- Up-to-date: /home/jj/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/package.xml
+[0.517s] Invoked command in '/home/jj/chapt4/chapt4_ws/build/demo_cpp_service' returned '0': AMENT_PREFIX_PATH=/home/jj/chapt4/chapt4_ws/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jj/chapt4/chapt4_ws/install/chapt4_interfaces:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/jj/chapt4/chapt4_ws/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/jj/chapt4/chapt4_ws/install/chapt4_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/jj/chapt4/chapt4_ws/build/demo_cpp_service

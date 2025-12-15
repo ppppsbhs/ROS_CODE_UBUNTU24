@@ -1,0 +1,72 @@
+-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found chapt4_interfaces: 0.0.0 (/home/jj/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/cmake)
+-- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rclcpp: 28.1.12 (/opt/ros/jazzy/share/rclcpp/cmake)
+-- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found turtlesim: 1.8.3 (/opt/ros/jazzy/share/turtlesim/cmake)
+-- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+-- Added test 'cppcheck' to perform static code analysis on C / C++ code
+-- Configured cppcheck include dirs: 
+-- Configured cppcheck exclude dirs and/or files: 
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'uncrustify' to check C / C++ code style
+-- Configured uncrustify additional arguments: 
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done (0.4s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/jj/chapt4/chapt4_ws/build/demo_cpp_service
+[ 25%] [32mBuilding CXX object CMakeFiles/patrol_client.dir/src/patrol_client.cpp.o[0m
+[ 75%] Built target turtle_control
+In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+                 from [01m[K/home/jj/chapt4/chapt4_ws/src/demo_cpp_service/src/patrol_client.cpp:1[m[K:
+[01m[K/home/jj/chapt4/chapt4_ws/src/demo_cpp_service/src/patrol_client.cpp:[m[K In lambda function:
+[01m[K/home/jj/chapt4/chapt4_ws/src/demo_cpp_service/src/patrol_client.cpp:33:49:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Kdouble[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+   33 |                 RCLCPP_INFO(this->get_logger(), [01;35m[K"目标点%d,%d"[m[K,[32m[Krequest->target_x[m[K, request->target_y);
+      |                                                 [01;35m[K^~~~~~~~~~~~~[m[K [32m[K~~~~~~~~~~~~~~~~~[m[K
+      |                                                                        [32m[K|[m[K
+      |                                                                        [32m[Kdouble[m[K
+[01m[K/home/jj/chapt4/chapt4_ws/src/demo_cpp_service/src/patrol_client.cpp:33:57:[m[K [01;36m[Knote: [m[Kformat string is defined here
+   33 |                 RCLCPP_INFO(this->get_logger(), "目标点[01;36m[K%d[m[K,%d",request->target_x, request->target_y);
+      |                                                        [01;36m[K~^[m[K
+      |                                                         [01;36m[K|[m[K
+      |                                                         [01;36m[Kint[m[K
+      |                                                        [32m[K%f[m[K
+[01m[K/home/jj/chapt4/chapt4_ws/src/demo_cpp_service/src/patrol_client.cpp:33:49:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 6 has type ‘[01m[Kdouble[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+   33 |                 RCLCPP_INFO(this->get_logger(), [01;35m[K"目标点%d,%d"[m[K,request->target_x, [32m[Krequest->target_y[m[K);
+      |                                                 [01;35m[K^~~~~~~~~~~~~[m[K                    [32m[K~~~~~~~~~~~~~~~~~[m[K
+      |                                                                                           [32m[K|[m[K
+      |                                                                                           [32m[Kdouble[m[K
+[01m[K/home/jj/chapt4/chapt4_ws/src/demo_cpp_service/src/patrol_client.cpp:33:60:[m[K [01;36m[Knote: [m[Kformat string is defined here
+   33 |                 RCLCPP_INFO(this->get_logger(), "目标点%d,[01;36m[K%d[m[K",request->target_x, request->target_y);
+      |                                                           [01;36m[K~^[m[K
+      |                                                            [01;36m[K|[m[K
+      |                                                            [01;36m[Kint[m[K
+      |                                                           [32m[K%f[m[K
+In file included from [01m[K/usr/include/c++/13/bits/stl_tempbuf.h:61[m[K,
+                 from [01m[K/usr/include/c++/13/memory:66[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:169[m[K:
+/usr/include/c++/13/bits/stl_construct.h: In instantiation of ‘[01m[Kvoid std::[01;32m[K_Construct[m[K(_Tp*, _Args&& ...) [35m[K[with _Tp = PatrolClient; _Args = {const char (&)[18]}][m[K[m[K’:
+[01m[K/usr/include/c++/13/bits/alloc_traits.h:661:19:[m[K   required from ‘[01m[Kstatic void std::allocator_traits<std::allocator<void> >::[01;32m[Kconstruct[m[K(allocator_type&, _Up*, _Args&& ...) [35m[K[with _Up = PatrolClient; _Args = {const char (&)[18]}; allocator_type = std::allocator<void>][m[K[m[K’
+[01m[K/usr/include/c++/13/bits/shared_ptr_base.h:604:39:[m[K   required from ‘[01m[Kstd::_Sp_counted_ptr_inplace<_Tp, _Alloc, _Lp>::[01;32m[K_Sp_counted_ptr_inplace[m[K(_Alloc, _Args&& ...) [35m[K[with _Args = {const char (&)[18]}; _Tp = PatrolClient; _Alloc = std::allocator<void>; __gnu_cxx::_Lock_policy _Lp = __gnu_cxx::_S_atomic][m[K[m[K’
+[01m[K/usr/include/c++/13/bits/shared_ptr_base.h:971:16:[m[K   required from ‘[01m[Kstd::__shared_count<_Lp>::[01;32m[K__shared_count[m[K(_Tp*&, std::_Sp_alloc_shared_tag<_Alloc>, _Args&& ...) [35m[K[with _Tp = PatrolClient; _Alloc = std::allocator<void>; _Args = {const char (&)[18]}; __gnu_cxx::_Lock_policy _Lp = __gnu_cxx::_S_atomic][m[K[m[K’
+[01m[K/usr/include/c++/13/bits/shared_ptr_base.h:1712:14:[m[K   required from ‘[01m[Kstd::__shared_ptr<_Tp, _Lp>::[01;32m[K__shared_ptr[m[K(std::_Sp_alloc_shared_tag<_Tp>, _Args&& ...) [35m[K[with _Alloc = std::allocator<void>; _Args = {const char (&)[18]}; _Tp = PatrolClient; __gnu_cxx::_Lock_policy _Lp = __gnu_cxx::_S_atomic][m[K[m[K’
+[01m[K/usr/include/c++/13/bits/shared_ptr.h:464:59:[m[K   required from ‘[01m[Kstd::shared_ptr<_Tp>::[01;32m[Kshared_ptr[m[K(std::_Sp_alloc_shared_tag<_Tp>, _Args&& ...) [35m[K[with _Alloc = std::allocator<void>; _Args = {const char (&)[18]}; _Tp = PatrolClient][m[K[m[K’
+[01m[K/usr/include/c++/13/bits/shared_ptr.h:1009:14:[m[K   required from ‘[01m[Kstd::shared_ptr<typename std::enable_if<(! std::is_array< <template-parameter-1-1> >::value), _Tp>::type> std::[01;32m[Kmake_shared[m[K(_Args&& ...) [35m[K[with _Tp = PatrolClient; _Args = {const char (&)[18]}; typename enable_if<(! is_array< <template-parameter-1-1> >::value), _Tp>::type = PatrolClient][m[K[m[K’
+[01m[K/home/jj/chapt4/chapt4_ws/src/demo_cpp_service/src/patrol_client.cpp:57:47:[m[K   required from here
+[01m[K/usr/include/c++/13/bits/stl_construct.h:119:7:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KPatrolClient::PatrolClient(const char [18])[m[K’
+  119 |       [01;31m[K::new((void*)__p) _Tp(std::forward<_Args>(__args)...)[m[K;
+      |       [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/jj/chapt4/chapt4_ws/src/demo_cpp_service/src/patrol_client.cpp:15:9:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[KPatrolClient::[01;32m[KPatrolClient[m[K()[m[K’
+   15 |         [01;36m[KPatrolClient[m[K():Node("turtle_controller")
+      |         [01;36m[K^~~~~~~~~~~~[m[K
+[01m[K/home/jj/chapt4/chapt4_ws/src/demo_cpp_service/src/patrol_client.cpp:15:9:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+gmake[2]: *** [CMakeFiles/patrol_client.dir/build.make:76: CMakeFiles/patrol_client.dir/src/patrol_client.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/patrol_client.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

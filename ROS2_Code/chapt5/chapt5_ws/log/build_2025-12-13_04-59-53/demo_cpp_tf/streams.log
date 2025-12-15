@@ -1,0 +1,25 @@
+[0.007s] Invoking command in '/home/jj/chapt5/chapt5_ws/build/demo_cpp_tf': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jj/chapt5/chapt5_ws/install/demo_python_tf:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/jj/chapt5/chapt5_ws/build/demo_cpp_tf -- -j5 -l5
+[0.048s] [ 50%] [32mBuilding CXX object CMakeFiles/static_tf_broadcaster.dir/src/static_tf_broadcaster.cpp.o[0m
+[1.965s] [100%] [32m[1mLinking CXX executable static_tf_broadcaster[0m
+[2.046s] [100%] Built target static_tf_broadcaster
+[2.051s] Invoked command in '/home/jj/chapt5/chapt5_ws/build/demo_cpp_tf' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jj/chapt5/chapt5_ws/install/demo_python_tf:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/jj/chapt5/chapt5_ws/build/demo_cpp_tf -- -j5 -l5
+[2.055s] Invoking command in '/home/jj/chapt5/chapt5_ws/build/demo_cpp_tf': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jj/chapt5/chapt5_ws/install/demo_python_tf:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/jj/chapt5/chapt5_ws/build/demo_cpp_tf
+[2.059s] -- Install configuration: ""
+[2.059s] -- Installing: /home/jj/chapt5/chapt5_ws/install/demo_cpp_tf/lib/demo_cpp_tf/static_tf_broadcaster
+[2.060s] -- Set non-toolchain portion of runtime path of "/home/jj/chapt5/chapt5_ws/install/demo_cpp_tf/lib/demo_cpp_tf/static_tf_broadcaster" to ""
+[2.060s] -- Up-to-date: /home/jj/chapt5/chapt5_ws/install/demo_cpp_tf/share/ament_index/resource_index/package_run_dependencies/demo_cpp_tf
+[2.060s] -- Up-to-date: /home/jj/chapt5/chapt5_ws/install/demo_cpp_tf/share/ament_index/resource_index/parent_prefix_path/demo_cpp_tf
+[2.060s] -- Up-to-date: /home/jj/chapt5/chapt5_ws/install/demo_cpp_tf/share/demo_cpp_tf/environment/ament_prefix_path.sh
+[2.060s] -- Up-to-date: /home/jj/chapt5/chapt5_ws/install/demo_cpp_tf/share/demo_cpp_tf/environment/ament_prefix_path.dsv
+[2.060s] -- Up-to-date: /home/jj/chapt5/chapt5_ws/install/demo_cpp_tf/share/demo_cpp_tf/environment/path.sh
+[2.060s] -- Up-to-date: /home/jj/chapt5/chapt5_ws/install/demo_cpp_tf/share/demo_cpp_tf/environment/path.dsv
+[2.060s] -- Up-to-date: /home/jj/chapt5/chapt5_ws/install/demo_cpp_tf/share/demo_cpp_tf/local_setup.bash
+[2.060s] -- Up-to-date: /home/jj/chapt5/chapt5_ws/install/demo_cpp_tf/share/demo_cpp_tf/local_setup.sh
+[2.060s] -- Up-to-date: /home/jj/chapt5/chapt5_ws/install/demo_cpp_tf/share/demo_cpp_tf/local_setup.zsh
+[2.060s] -- Up-to-date: /home/jj/chapt5/chapt5_ws/install/demo_cpp_tf/share/demo_cpp_tf/local_setup.dsv
+[2.060s] -- Installing: /home/jj/chapt5/chapt5_ws/install/demo_cpp_tf/share/demo_cpp_tf/package.dsv
+[2.060s] -- Up-to-date: /home/jj/chapt5/chapt5_ws/install/demo_cpp_tf/share/ament_index/resource_index/packages/demo_cpp_tf
+[2.060s] -- Up-to-date: /home/jj/chapt5/chapt5_ws/install/demo_cpp_tf/share/demo_cpp_tf/cmake/demo_cpp_tfConfig.cmake
+[2.060s] -- Up-to-date: /home/jj/chapt5/chapt5_ws/install/demo_cpp_tf/share/demo_cpp_tf/cmake/demo_cpp_tfConfig-version.cmake
+[2.060s] -- Up-to-date: /home/jj/chapt5/chapt5_ws/install/demo_cpp_tf/share/demo_cpp_tf/package.xml
+[2.061s] Invoked command in '/home/jj/chapt5/chapt5_ws/build/demo_cpp_tf' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jj/chapt5/chapt5_ws/install/demo_python_tf:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/jj/chapt5/chapt5_ws/build/demo_cpp_tf

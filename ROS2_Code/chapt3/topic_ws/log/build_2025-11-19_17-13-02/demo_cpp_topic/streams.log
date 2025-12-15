@@ -1,0 +1,35 @@
+[0.006s] Invoking command in '/home/jj/ROS2_Code/chapt3/topic_ws/build/demo_cpp_topic': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/jj/ROS2_Code/chapt3/topic_ws/src/demo_cpp_topic -DCMAKE_INSTALL_PREFIX=/home/jj/ROS2_Code/chapt3/topic_ws/install/demo_cpp_topic
+[0.011s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.109s] -- Found rclcpp: 28.1.12 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.120s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.124s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.130s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.136s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.163s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.164s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.191s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.218s] -- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[0.231s] -- Found turtlesim: 1.8.3 (/opt/ros/jazzy/share/turtlesim/cmake)
+[0.255s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.305s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.306s] -- Configured cppcheck include dirs: 
+[0.306s] -- Configured cppcheck exclude dirs and/or files: 
+[0.306s] -- Added test 'lint_cmake' to check CMake code style
+[0.307s] -- Added test 'uncrustify' to check C / C++ code style
+[0.307s] -- Configured uncrustify additional arguments: 
+[0.307s] -- Added test 'xmllint' to check XML markup files
+[0.308s] -- Configuring done (0.3s)
+[0.315s] -- Generating done (0.0s)
+[0.316s] -- Build files have been written to: /home/jj/ROS2_Code/chapt3/topic_ws/build/demo_cpp_topic
+[0.320s] Invoked command in '/home/jj/ROS2_Code/chapt3/topic_ws/build/demo_cpp_topic' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/jj/ROS2_Code/chapt3/topic_ws/src/demo_cpp_topic -DCMAKE_INSTALL_PREFIX=/home/jj/ROS2_Code/chapt3/topic_ws/install/demo_cpp_topic
+[0.320s] Invoking command in '/home/jj/ROS2_Code/chapt3/topic_ws/build/demo_cpp_topic': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/jj/ROS2_Code/chapt3/topic_ws/build/demo_cpp_topic -- -j5 -l5
+[0.342s] [ 50%] [32mBuilding CXX object CMakeFiles/turtle_circle.dir/src/turtle_circle.cpp.o[0m
+[0.356s] [100%] [32m[1mLinking CXX executable turtle_circle[0m
+[0.445s] /usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/Scrt1.o: in function `_start':
+[0.445s] (.text+0x1c): undefined reference to `main'
+[0.445s] /usr/bin/ld: (.text+0x20): undefined reference to `main'
+[0.446s] collect2: error: ld returned 1 exit status
+[0.447s] gmake[2]: *** [CMakeFiles/turtle_circle.dir/build.make:178: turtle_circle] Error 1
+[0.447s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/turtle_circle.dir/all] Error 2
+[0.447s] gmake: *** [Makefile:146: all] Error 2
+[0.449s] Invoked command in '/home/jj/ROS2_Code/chapt3/topic_ws/build/demo_cpp_topic' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/jj/ROS2_Code/chapt3/topic_ws/build/demo_cpp_topic -- -j5 -l5
